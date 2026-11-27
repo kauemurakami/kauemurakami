@@ -15,6 +15,7 @@
   - [**minimals_state_manager**](https://pub.dev/packages/minimals_state_manager).
   - [**flutter_tamper_detector**](https://pub.dev/packages/flutter_tamper_detector). 
   - [**app_version_update**](https://pub.dev/packages/app_version_update).
+  - [**jsonl**](https://pub.dev/packages/jsonl).
   - [**loading_status_button**](https://pub.dev/packages/loading_status_button).
   - [**flutter_hover_effect**](https://pub.dev/packages/flutter_hover_effect).
   - [**easy_test_variants**](https://pub.dev/packages/easy_test_variants).
