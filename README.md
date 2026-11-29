@@ -20,7 +20,7 @@
   - [**flutter_hover_effect**](https://pub.dev/packages/flutter_hover_effect).
   - [**easy_test_variants**](https://pub.dev/packages/easy_test_variants).
 - Creator and maintainer open-source projects  
-  - [**getx_pattern**](https://pub.dev/packages/getx_pattern](https://github.com/kauemurakami/getx_pattern)).
+  - [**getx_pattern**](https://github.com/kauemurakami/getx_pattern).
   - [**getx_snippets**](https://marketplace.visualstudio.com/items?itemName=get-snippets.get-snippets).
   - [**minimals_architecture**](https://github.com/kauemurakami/minimals_architecture).
   - [**go-fast-snippets**](https://marketplace.visualstudio.com/items?itemName=go-snippets.go-fast-snippets&ssr=false#overview).
